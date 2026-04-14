@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "project-tae5",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "ba3afccd-02eb-4338-9447-0c1e0a96ed6e",
+			"database_name": "tae5-template-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
